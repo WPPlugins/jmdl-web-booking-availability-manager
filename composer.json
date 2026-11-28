@@ -1,0 +1,17 @@
+{
+  "name": "jmarck/web-booking-availability-manager",
+  "description": "Web Booking & Availability Manager for native WordPress, headless WordPress, and Bedrock.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "WBAM\\": "src/"
+    }
+  },
+  "extra": {
+    "installer-name": "web-booking-availability-manager"
+  }
+}

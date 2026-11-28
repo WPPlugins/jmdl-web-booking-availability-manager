@@ -1,0 +1,13 @@
+#adminmenu #toplevel_page_jmdl>a.menu-top>.wp-menu-image,
+#adminmenu #toplevel_page_wbam-dashboard>a.menu-top>.wp-menu-image{width:36px!important;height:34px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;box-sizing:border-box!important;text-align:center!important}
+#adminmenu #toplevel_page_jmdl>a.menu-top>.wp-menu-image img,
+#adminmenu #toplevel_page_wbam-dashboard>a.menu-top>.wp-menu-image img{display:block!important;position:static!important;width:20px!important;height:20px!important;min-width:20px!important;min-height:20px!important;max-width:20px!important;max-height:20px!important;padding:0!important;margin:0!important;object-fit:contain!important;opacity:1!important;filter:none!important;transform:none!important}
+#adminmenu #toplevel_page_jmdl>a.menu-top>.wp-menu-image:before,
+#adminmenu #toplevel_page_wbam-dashboard>a.menu-top>.wp-menu-image:before{display:none!important;content:none!important}
+body.wbam-plugin-active #adminmenu #toplevel_page_jmdl>a.menu-top{background:#3858e9!important;color:#fff!important}
+body.wbam-plugin-active #adminmenu #toplevel_page_jmdl>a.menu-top .wp-menu-name{color:#fff!important}
+body.wbam-plugin-active #adminmenu #toplevel_page_jmdl .wp-submenu a[href*="page=wbam-dashboard"]{color:#fff!important;font-weight:600!important}
+body.wbam-plugin-active #adminmenu #toplevel_page_jmdl .wp-submenu li:has(a[href*="page=wbam-dashboard"]){background:rgba(255,255,255,.08)!important}
+#adminmenu .wp-submenu .jmdl-wbam-child-menu{display:block;padding-left:14px;font-weight:400}
+#adminmenu .wp-submenu a.current .jmdl-wbam-child-menu{font-weight:600;color:#fff}
+#adminmenu #toplevel_page_jmdl{z-index:1!important}

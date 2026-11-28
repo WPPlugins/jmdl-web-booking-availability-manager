@@ -1,0 +1,38 @@
+/* Canonical human-readable source corresponding to assets/admin/css/booking-notifications.css */
+.wbam-admin-booking-toast{
+    position:fixed;
+    right:24px;
+    bottom:24px;
+    z-index:100200;
+    width:min(360px,calc(100vw - 48px));
+    padding:16px;
+    border:1px solid #c7d2fe;
+    border-left:4px solid #315bea;
+    border-radius:10px;
+    background:#fff;
+    box-shadow:0 18px 50px rgba(15,23,42,.2);
+    display:grid;
+    gap:8px
+}
+.wbam-admin-booking-toast strong{
+    font-size:15px
+}
+.wbam-admin-booking-toast span{
+    color:#475569
+}
+.wbam-admin-booking-toast>div{
+    margin-top:3px
+}
+.wbam-admin-booking-toast .button-link{
+    text-align:left
+}
+.wbam-tab-count.has-new{
+    box-shadow:0 0 0 3px rgba(49,91,234,.18)
+}
+@media(max-width:782px){
+    .wbam-admin-booking-toast{
+        right:12px;
+        bottom:12px;
+        width:calc(100vw - 24px)
+    }
+}
